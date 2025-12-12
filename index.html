@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Spa Mascotas</title>
+    <link rel="stylesheet" href="css\estilo.css">
+</head>
+<body>
+    <header id="encabezado">
+        <img src="imagenes\logotipo.jpg" width="100" id="Logo" alt="Logo">
+        <h1>Spa de Mascotas </h1>
+        <h5>🐶🐾PAW Y RELAX🐾🐈</h5>
+
+    </header>
+
+    <!-- LOGIN -->
+    <section id="login-section">
+        <h2>Iniciar Sesión</h2>
+        <input id="login-user" type="text" placeholder="Usuario">
+        <input id="login-pass" type="password" placeholder="Contraseña">
+        <button onclick="login()">Ingresar</button>
+    </section>
+
+    <!-- NAV -->
+    <nav id="menu" class="hidden">
+        <button onclick="mostrar('registro')">Registro</button>
+        <button onclick="mostrar('agenda')">Agenda</button>
+        <button onclick="mostrar('carrito')">Carrito</button>
+        <button onclick="cerrarSesion()">Cerrar Sesión</button>
+    </nav>
+
+    <!-- MODULO REGISTRO -->
+    <section id="registro" class="hidden">
+        <h2>Registrar Dueño</h2>
+        <input id="dueno-nombre" type="text" placeholder="Nombre">
+        <input id="dueno-tel" type="text" placeholder="Teléfono">
+        <input id="dueno-correo" type="text" placeholder="Correo">
+        <button onclick="guardarDueno()">Guardar Dueño</button>
+
+        <h2>Registrar Mascota</h2>
+        <input id="mascota-nombre" type="text" placeholder="Nombre">
+        <input id="mascota-especie" type="text" placeholder="Especie">
+        <input id="mascota-raza" type="text" placeholder="Raza">
+        <button onclick="guardarMascota()">Guardar Mascota</button>
+    </section>
+
+    <!-- MODULO AGENDA -->
+    <section id="agenda" class="hidden">
+        <h2>Agendar Servicio</h2>
+        <input id="ag-fecha" type="date">
+        <input id="ag-hora" type="time">
+        <input id="ag-mascota" type="text" placeholder="Mascota">
+        <input id="ag-servicio" type="text" placeholder="Servicio">
+        <button onclick="guardarAgenda()">Guardar</button>
+    </section>
+
+    <!-- MODULO CARRITO -->
+    <section id="carrito" class="hidden">
+        <h2>Catálogo</h2>
+        <div id="catalogo"></div>
+
+        <h2>Carrito</h2>
+        <div id="items"></div>
+        <p id="totales"></p>
+    </section>
+
+    <script src="js\script.js"></script>
+</body>
+</html>
